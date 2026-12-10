@@ -20,7 +20,7 @@ Repositorio dedicado al estudio y la práctica del lenguaje de programación Pyt
 - Funciones.
 - Métodos.
 - Módulos.
-## Ejercicios y aplicaciones
+## Aplicaciones
 - Programas desarrollados.
 - Ejercicios de primer parcial.
 - Ejercicios de segundo parcial.
